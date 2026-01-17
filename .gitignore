@@ -1,0 +1,7 @@
+# すべてのファイルを無視
+*
+
+# 管理対象のファイルを許可
+!control.py
+!README.md
+!.gitignore
